@@ -1,0 +1,70 @@
+div{
+    text-align: center;
+    
+    
+}
+image{
+    text-align: center;
+    width: 6px;
+    height: 10px;
+}
+   
+
+img{
+    width: 210ex;
+    height: 40x;
+
+}
+
+
+table,th,tr{
+    border-collapse: collapse;
+}
+h1,h2,h3, P{
+    text-align: center;
+}
+h1{
+    color: brown;
+}
+h2{
+    color: blue;
+}
+h3{
+    color: blueviolet;
+}
+table{
+    align-content: center;
+    align-items: center;
+}
+body{
+    background-color: antiquewhite;
+}
+h4{
+    color: blue;
+}
+a{
+    text-align: center;
+}
+.topnav {
+    background-color: rgb(57, 82, 74);
+    overflow: hidden;
+    
+    
+}
+.topnav a {
+    text-align: center;
+    font-size: 25px;
+    text-decoration: none;
+    padding: 20px 25px;
+    float: left;
+    text-align: center;
+    color: rgb(232, 20, 112);
+}
+.topnav a.active {
+    background-color: black;
+    color: rgb(60, 20, 219);
+}
+h1{
+    background-color: white;
+    font-size: 50px;
+}
